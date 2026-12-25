@@ -24,9 +24,9 @@ import "./Booking.css";
 
 const Booking = ({ toggleToast,  displayToast}) => {
   const [user_id, service_id, template_id] = [
-    process.env.REACT_APP_EMAIL_USER,
-    process.env.REACT_APP_EMAIL_SERVICE,
-    process.env.REACT_APP_EMAIL_TEMPLATE,
+    import.meta.env.REACT_APP_EMAIL_USER,
+    import.meta.env.REACT_APP_EMAIL_SERVICE,
+    import.meta.env.REACT_APP_EMAIL_TEMPLATE,
   ];
 
   const handleSendEmail = (e) => {
