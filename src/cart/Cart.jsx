@@ -3,7 +3,7 @@ import { useCart } from "react-use-cart";
 import axios from 'axios'
 import "./cart.css";
 
-const server_url=process.env.REACT_APP_SERVER_URL
+const server_url=import.meta.env.REACT_APP_SERVER_URL
 
 const handleCheckout = async (items, toggleToast, displayToast) => {
   let itemArr = []

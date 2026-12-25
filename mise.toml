@@ -10,17 +10,17 @@ run = [
 ]
 
 [tasks.dev]
-description = "CRA dev server (reads .env)"
-run = "npm start"
+description = "Vite dev server (reads .env)"
+run = "npm run dev"
 
 [tasks.build]
 description = "Production build"
 run = "npm run build"
 
 [tasks.test]
-description = "Jest, once (no tests yet)"
-run = "CI=true npm test -- --passWithNoTests"
+description = "Vitest, once (no tests yet)"
+run = "npm test"
 
 [tasks.lint]
-description = "ESLint (react-app config)"
-run = "npx eslint --ext .js,.jsx src"
+description = "ESLint"
+run = "npm run lint"

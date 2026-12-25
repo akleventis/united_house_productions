@@ -11,7 +11,7 @@ Website for United House Productions — a house music events and artist managem
 
 ## Stack
 
-- React 17, React Router v6, React Bootstrap
+- React 18, React Router v7, React Bootstrap, Vite
 - Contentful (CMS for events, about content, and product images)
 - EmailJS (booking contact form)
 - Hosted on Netlify
