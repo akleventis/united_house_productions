@@ -91,8 +91,12 @@ const Booking = ({ toggleToast,  displayToast}) => {
           </div>
         </div>
         <div className="form-retired">
-          <h4>503: Service Unavailable</h4>
-          <p>United House Productions is no longer active, so this booking form has been retired.</p>
+          <p>
+            This form is no longer in use. Please send emails to{" "}
+            <a href="mailto:unitedhouseproductions@gmail.com">
+              unitedhouseproductions@gmail.com
+            </a>
+          </p>
         </div>
         {/* legacy EmailJS form, see handleSendEmail above
         <form id="email-form" onSubmit={handleSendEmail}>
