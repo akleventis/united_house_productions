@@ -2,8 +2,8 @@ import { createClient } from "contentful";
 import "../App.css";
 
 const useContentful = () => {
-  const cSpace = process.env.REACT_APP_CONTENTFUL_SPACE;
-  const cAPI = process.env.REACT_APP_CONTENTFUL_API;
+  const cSpace = import.meta.env.REACT_APP_CONTENTFUL_SPACE;
+  const cAPI = import.meta.env.REACT_APP_CONTENTFUL_API;
 
   const client = createClient({
     space: cSpace,

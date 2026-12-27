@@ -1,3 +1,3 @@
-export { default as Footer } from "./Footer.js";
-export { default as Header } from "./Header.js";
-export { default as Navigate } from "./Navigate.js";
+export { default as Footer } from "./Footer.jsx";
+export { default as Header } from "./Header.jsx";
+export { default as Navigate } from "./Navigate.jsx";

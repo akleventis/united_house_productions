@@ -1,7 +1,7 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */
 import { Navbar, Container, Nav } from "react-bootstrap";
 import { Link } from "react-router-dom";
-import Cart from "../../cart/Cart.js";
+import Cart from "../../cart/Cart.jsx";
 import { SocialIcon } from "react-social-icons";
 import "./Header.css";
 

@@ -1,7 +1,7 @@
 import "./App.css";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { useState, useEffect } from "react";
-import BootstrapToast from "./lib/Toast.js";
+import BootstrapToast from "./lib/Toast.jsx";
 import useContentful from "./lib/useContenful.js";
 import {
   About,

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Flyer from "./flyer/Flyer.js";
+import Flyer from "./flyer/Flyer.jsx";
 import "./events.css";
 import moment from "moment";
 

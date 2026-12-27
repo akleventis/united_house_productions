@@ -64,6 +64,12 @@ form {
   max-width:400px; 
 }
 
+.form-retired {
+  padding-left: 3em;
+  max-width: 400px;
+  text-align: center;
+}
+
 .feedback-input {
   color: white;
   font-family: Helvetica, Arial, sans-serif;
@@ -135,7 +141,7 @@ textarea {
     text-align: center;
     margin-left: 0;
   }
-  form { 
+  form, .form-retired { 
     padding-left: 0;
   }
 }
