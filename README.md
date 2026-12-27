@@ -6,14 +6,13 @@ Website for United House Productions — a house music events and artist managem
 
 - **Events** — upcoming shows and flyers pulled from Contentful
 - **About** — bio text and image carousel, managed via Contentful
-- **Booking** — contact form (EmailJS) for booking inquiries and local talent submissions
+- **Booking** — contact info; the EmailJS form is retired (commented out in `Booking.jsx`)
 - **Merch** — product listings with a shopping cart
 
 ## Stack
 
 - React 18, React Router v7, React Bootstrap, Vite
 - Contentful (CMS for events, about content, and product images)
-- EmailJS (booking contact form)
 - Hosted on Netlify
 
 ## Setup
@@ -21,7 +20,7 @@ Website for United House Productions — a house music events and artist managem
 ```bash
 mise install                    # Node 24 (pinned in mise.toml)
 mise run setup                  # secret-scanning hook + npm ci
-op inject -i .env.tpl -o .env   # EmailJS + Contentful keys from 1Password
+op inject -i .env.tpl -o .env   # Contentful keys from 1Password
 mise run dev
 ```
 

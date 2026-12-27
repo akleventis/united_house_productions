@@ -1,4 +1,4 @@
-import emailjs from "emailjs-com";
+// import emailjs from "emailjs-com";
 import { SocialIcon } from "react-social-icons";
 // import axios from 'axios'
 import "./Booking.css";
@@ -23,38 +23,41 @@ import "./Booking.css";
 
 
 const Booking = ({ toggleToast,  displayToast}) => {
-  const [user_id, service_id, template_id] = [
-    import.meta.env.REACT_APP_EMAIL_USER,
-    import.meta.env.REACT_APP_EMAIL_SERVICE,
-    import.meta.env.REACT_APP_EMAIL_TEMPLATE,
-  ];
-
-  const handleSendEmail = (e) => {
-    e.preventDefault();
-    emailjs.sendForm(service_id, template_id, e.target, user_id).then(
-      (result) => {
-        console.log(result.text);
-        toggleToast("Your message has been delivered", displayToast);
-        document.getElementById("email-form").reset();
-      },
-      (error) => {
-        console.log(error.text);
-        toggleToast("error sending email", displayToast);
-      }
-    );
-    console.log(e)
-  };
+  // legacy EmailJS form: United House Productions is no longer active, so nothing sends anymore
+  // to revive: npm i emailjs-com, then uncomment this, the import and the <form> below
+  // const [user_id, service_id, template_id] = [
+  //   import.meta.env.REACT_APP_EMAIL_USER,
+  //   import.meta.env.REACT_APP_EMAIL_SERVICE,
+  //   import.meta.env.REACT_APP_EMAIL_TEMPLATE,
+  // ];
+  //
+  // const handleSendEmail = (e) => {
+  //   e.preventDefault();
+  //   emailjs.sendForm(service_id, template_id, e.target, user_id).then(
+  //     (result) => {
+  //       console.log(result.text);
+  //       toggleToast("Your message has been delivered", displayToast);
+  //       document.getElementById("email-form").reset();
+  //     },
+  //     (error) => {
+  //       console.log(error.text);
+  //       toggleToast("error sending email", displayToast);
+  //     }
+  //   );
+  //   console.log(e)
+  // };
 
   return (
     <div className="contact-container">
       <h3 className="router-title">
         Booking via{" "}
+        {/* website booking retired with the form below
         <SocialIcon
           className="inline-social"
           style={{ height: 20, width: 20 }}
           url=""
         />{" "}
-        Website{" "}
+        Website{" "} */}
         <SocialIcon
           style={{ height: 20, width: 20 }}
           className="inline-social"
@@ -87,6 +90,11 @@ const Booking = ({ toggleToast,  displayToast}) => {
             <p><b>{"> "}</b>Make sure to include your <em>name</em>, <em>email</em>, and any <em>links</em> showcasing personal songs or mixes.</p>
           </div>
         </div>
+        <div className="form-retired">
+          <h4>503: Service Unavailable</h4>
+          <p>United House Productions is no longer active, so this booking form has been retired.</p>
+        </div>
+        {/* legacy EmailJS form, see handleSendEmail above
         <form id="email-form" onSubmit={handleSendEmail}>
           <input
             name="from_name"
@@ -113,7 +121,7 @@ const Booking = ({ toggleToast,  displayToast}) => {
             placeholder="Message"
           ></textarea>
           <input type="submit" value="SEND" />
-        </form>
+        </form> */}
       </div>
     </div>
   );
