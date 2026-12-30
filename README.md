@@ -7,12 +7,12 @@ Website for United House Productions — a house music events and artist managem
 - **Events** — upcoming shows and flyers pulled from Contentful
 - **About** — bio text and image carousel, managed via Contentful
 - **Booking** — contact info; the EmailJS form is retired (commented out in `Booking.jsx`)
-- **Merch** — product listings with a shopping cart
+- **Merch** — "coming soon" placeholder
 
 ## Stack
 
 - React 18, React Router v7, React Bootstrap, Vite
-- Contentful (CMS for events, about content, and product images)
+- Contentful (CMS for events and about content)
 - Hosted on Netlify
 
 ## Setup
