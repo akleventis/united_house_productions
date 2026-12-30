@@ -73,25 +73,7 @@ const useContentful = () => {
     }
   }
 
-  const getProductImages = async () => {
-    try {
-      const productImages = await client.getEntries({
-        content_type: "merch"
-      }); 
-      return productImages.items.map((item) => {
-        const e = item.fields
-        return {
-          ...item.fields,
-          e
-        }
-      })
-    } catch (err) {
-      console.log(err);
-    }
-  } 
-  
-
-  return { getEvents, getFeaturedArtists, getAboutText, getAboutImages, getProductImages };
+  return { getEvents, getFeaturedArtists, getAboutText, getAboutImages };
 };
 
 export default useContentful;

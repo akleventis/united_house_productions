@@ -1,26 +1,6 @@
 // import emailjs from "emailjs-com";
 import { SocialIcon } from "react-social-icons";
-// import axios from 'axios'
 import "./Booking.css";
-
-// Implement once server is live
-// const server_url=process.env.REACT_APP_SERVER_URL
-// const Booking = () => {
-// const handleSendEmail = async (e) => {
-//   e.preventDefault();
-//   var [name, email, body] = [e.target[0].value, e.target[1].value, e.target[2].value]
-//   try {
-//     const resp = await axios.post(`${server_url}/mail`, {name: name, from: email, body: body})
-//     if (resp.status === 202) {
-//         toast("Your message has been delivered");
-//         document.getElementById('email-form').reset();
-//     }
-//   } catch (error) {
-//     toast.error("Network Error");
-//     return;
-//   }
-// };
-
 
 const Booking = ({ toggleToast,  displayToast}) => {
   // legacy EmailJS form: United House Productions is no longer active, so nothing sends anymore

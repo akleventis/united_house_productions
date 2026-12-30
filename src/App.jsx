@@ -39,7 +39,6 @@ const App = () => {
   // --------------- //
 
   // Soundcloud Sidebar //
-  const [showCart, setCart] = useState(false);
   const [showSideBar, setSideBar] = useState(false);
   const handleViewSidebar = () => {
     setSideBar(!showSideBar);
@@ -74,27 +73,12 @@ const App = () => {
 
       <Header />
       <Router>
-        <Navigate
-          showCart={showCart}
-          setCart={setCart}
-          toggleToast={toggleToast}
-          displayToast={displayToast}
-        />
+        <Navigate />
         <div className="outer-container">
           <div className="inner-container">
             <Routes>
               <Route path="/" element={<Events events={events} />} />
-              <Route
-                path="/merch"
-                element={
-                  <Products
-                    products={{}}
-                    productMapping={[]}
-                    toggleToast={toggleToast}
-                    displayToast={displayToast}
-                  />
-                }
-              />
+              <Route path="/merch" element={<Products />} />
               <Route
                 path="/about"
                 element={<About textArr={aboutText} images={aboutImage} />}
